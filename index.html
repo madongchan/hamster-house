@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
-  <title>햄스터 하숙집</title>
+  <title>쪼꼬미즈 : 햄스테이</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#8bcfff">
@@ -71,13 +71,13 @@
     new ResizeObserver(fit).observe(canvas);
 
     var script = document.createElement("script");
-    script.src = "Build/Web.loader.js";
+    script.src = "Build/Web.loader.js?v=12271142";
     script.onerror = fail;
     script.onload = function () {
       createUnityInstance(canvas, {
-        dataUrl: "Build/Web.data.unityweb",
-        frameworkUrl: "Build/Web.framework.js.unityweb",
-        codeUrl: "Build/Web.wasm.unityweb",
+        dataUrl: "Build/Web.data.unityweb?v=12271142",
+        frameworkUrl: "Build/Web.framework.js.unityweb?v=12271142",
+        codeUrl: "Build/Web.wasm.unityweb?v=12271142",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "ProjectH",
         productName: "햄스터 하숙집",
