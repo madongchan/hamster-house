@@ -1,5 +1,7 @@
 # 쪼꼬미즈 : 햄스테이 (웹 체험판)
 
-브라우저에서 바로 해 보는 체험판입니다. 게임 코드는 [ProjectH](https://github.com/madongchan/ProjectH)에 있습니다.
+햄스터가 빈방을 꾸미고 동물 이웃과 사는 게임입니다. 설치하지 않고 브라우저에서 바로 해 볼 수 있습니다.
 
-https://madongchan.github.io/hamster-house/
+**[체험판 열기](https://madongchan.github.io/hamster-house/)**
+
+혼자 Unity로 만들고 있습니다. 이 저장소에는 웹 빌드만 있고, 게임 코드는 공개하지 않습니다.
